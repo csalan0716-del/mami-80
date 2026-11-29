@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Boldog 80. születésnapot, Ili Mama!</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NYITÓKÉPERNYŐ -->
+<div id="intro-screen">
+    <h1>Boldog 80. születésnapot, Ili Mama! ❤️</h1>
+    <p>80 év szeretet, család és megszámlálhatatlan emlék.</p>
+</div>
+
+
+<!-- FEJLÉC -->
+<header class="hero">
+    <h1>Boldog 80. születésnapot, Ili Mama! ❤️</h1>
+    <p>80 év, rengeteg emlék, megszámlálhatatlan szeretet.</p>
+</header>
+
+
+<main>
+
+    <section class="photo-section">
+
+        <!-- FOTÓMOZAIK CÍME -->
+        <h2>80 év emlékei</h2>
+
+        <!-- 80-AS FOTÓMOZAIK -->
+        <div id="photo-mosaic" class="photo-mosaic"></div>
+
+        <!-- CSALÁDI ÜZENET A FOTÓK ALATT -->
+        <div class="memory-message">
+            80 év szeretet, család, nevetés és
+            megszámlálhatatlan közös emlék.
+
+            <span>Köszönjük, hogy vagy nekünk! ❤️</span>
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- NAGYÍTOTT KÉP -->
+<div id="lightbox" class="lightbox">
+
+    <button
+            id="close-lightbox"
+            class="close-button"
+            aria-label="Kép bezárása"
+    >
+        ×
+    </button>
+
+    <img
+            id="lightbox-image"
+            src=""
+            alt="Kinagyított családi fénykép"
+    >
+
+</div>
+
+
+<!-- HÁTTÉRZENE -->
+<audio id="background-music" loop>
+    <source src="music/zene.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- ZENE INDÍTÁSA -->
+<button id="music-button">
+    🎵 Zene indítása
+</button>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
